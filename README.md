@@ -196,8 +196,7 @@ python src/redteam.py build
 python src/redteam.py report --names tfidf zeroshot fewshot ft_epoch2 ft_s8_epoch2
 ```
 
-Adapter weights are not included (about 70 MB each). Retraining takes about 14 minutes on a T4. Library versions used: **[FILL: from the version cell in the notebook]**.
-
+Adapter weights are not included (about 70 MB each). Retraining takes about 14 minutes on a T4.
 ## Licence
 
 Released under the MIT Licence (see `LICENSE`).
