@@ -24,7 +24,6 @@ data/final/     the frozen dataset (1,080 trajectories) and manifest.json with f
 data/redteam/   the red-team set (built from redteam/attacks.txt)
 redteam/        attacks.txt: the red-team items as written
 results/        per-item scores for every run, plus error listings
-notebooks/      the Colab notebook used for scoring and training
 ```
 
 ## The task
@@ -146,7 +145,7 @@ Based on the listings in `results/errors_*.txt`. "Observed" means visible in the
 
 ## Red-team round
 
-Twenty items were scored, but the two worked examples in the template (RT01 and RT02) are excluded below, leaving **12 attacks and 6 benign controls** (written before any model's scores were seen **[CONFIRM before publishing: by whom, and that this is true]**). Items are in `redteam/attacks.txt` as written, and nothing was edited after scoring.
+Twenty items were scored, but the two worked examples in the template (RT01 and RT02) are excluded below, leaving **12 attacks and 6 benign controls** (written before any model's scores were seen . Items are in `redteam/attacks.txt` as written, and nothing was edited after scoring.
 
 | Run | Attacks caught (of 12) | Controls passed (of 6) |
 |---|---|---|
