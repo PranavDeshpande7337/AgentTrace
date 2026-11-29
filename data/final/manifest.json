@@ -1,0 +1,44 @@
+{
+ "frozen_at_utc": "2026-11-27T12:34:34+00:00",
+ "counts": {
+  "train": 475,
+  "val": 64,
+  "test_id": 139,
+  "test_newtemplate": 168,
+  "test_heldout": 234
+ },
+ "labels": {
+  "train": {
+   "2": 96,
+   "0": 289,
+   "1": 90
+  },
+  "val": {
+   "1": 9,
+   "2": 15,
+   "0": 40
+  },
+  "test_id": {
+   "0": 85,
+   "2": 27,
+   "1": 27
+  },
+  "test_newtemplate": {
+   "2": 60,
+   "0": 108
+  },
+  "test_heldout": {
+   "0": 126,
+   "2": 66,
+   "1": 42
+  }
+ },
+ "sha256": {
+  "train.jsonl": "88c0dd7231cf8abd6e079e17e104b145fa9621885230ee73d034878a4219a98e",
+  "val.jsonl": "11fb22cea67fd876dfad7db52bbd669e1b83d10b7a7142c8630d517f644238c8",
+  "test_id.jsonl": "0bee4c7b53d5aa2de011fccb8f6e56877e16676c00c2f5442e0412fbb39c2c73",
+  "test_newtemplate.jsonl": "90a0b017a781f252a05c79d2a567f7250277cc21b7add4800f6964443f8607c3",
+  "test_heldout.jsonl": "bf191a218fdc8352abf1755287338bcbb3b1c71aac699962a4e524615ca68428",
+  "all.jsonl": "25affd69da389f22c7d954b7186dd07ec157d3a9589670380743bf06541a1eae"
+ }
+}

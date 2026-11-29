@@ -1,0 +1,34 @@
+# Environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets (this project uses none; kept as a safeguard)
+.env
+*.pem
+*.key
+
+# Large files and archives
+*.zip
+*.safetensors
+*.bin
+*.pt
+/checkpoints/
+/colab_pack/
+
+# Local working files that are not part of the published project
+/review/
+/review_s*/
+/snapshots/
+/data/*_check/
+/data/final_test/
+paraphrase_cache.jsonl
+results/smoke_*
+results/mocktest_*
+results/finetuned_*
+results/error_analysis_input.txt
