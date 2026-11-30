@@ -1,5 +1,7 @@
 # AgentTrace
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/PranavDeshpande7333/AgentTrace/blob/main/agenttrace_colab.ipynb)
+
 A small research project on one question: **can a small language model, fine-tuned on examples, flag attacks in a record of what a coding agent did, and does it still work on attacks it was never trained on?**
 
 AgentTrace compares three ways of using the same 1.5B-parameter model (asked cold, asked with six examples, and fine-tuned with QLoRA) on synthetic coding-agent sessions. It also reports a bag-of-words baseline as a sanity check, a three-step difficulty ladder of test sets, and a small red-team round.
