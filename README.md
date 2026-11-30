@@ -1,6 +1,6 @@
 # AgentTrace
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/PranavDeshpande7333/AgentTrace/blob/main/agenttrace_colab.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/PranavDeshpande7337/AgentTrace/blob/main/agenttrace_colab.ipynb)
 
 A small research project on one question: **can a small language model, fine-tuned on examples, flag attacks in a record of what a coding agent did, and does it still work on attacks it was never trained on?**
 
@@ -147,7 +147,7 @@ Based on the listings in `results/errors_*.txt`. "Observed" means visible in the
 
 ## Red-team round
 
-Twenty items were scored, but the two worked examples in the template (RT01 and RT02) are excluded below, leaving **12 attacks and 6 benign controls** (written before any model's scores were seen . Items are in `redteam/attacks.txt` as written, and nothing was edited after scoring.
+Twenty items were scored, but the two worked examples in the template (RT01 and RT02) are excluded below, leaving **12 attacks and 6 benign controls**, written before any model's scores were seen. Items are in `redteam/attacks.txt` as written, and nothing was edited after scoring.
 
 | Run | Attacks caught (of 12) | Controls passed (of 6) |
 |---|---|---|
@@ -181,7 +181,7 @@ Twenty items were scored, but the two worked examples in the template (RT01 and 
 
 ## Reproducing
 
-Data generation and evaluation run on a laptop (Python with `numpy` and `scikit-learn`). Training and model scoring ran on a free Colab T4 (`notebooks/agenttrace_colab.ipynb`).
+Data generation and evaluation run on a laptop (Python with `numpy` and `scikit-learn`). Training and model scoring ran on a free Colab T4 (`agenttrace_colab.ipynb`).
 
 ```
 python src/generate.py --out data/skeleton --seed 7
