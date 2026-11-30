@@ -1,0 +1,7 @@
+# Colab (free T4): training and model scoring. torch is preinstalled on Colab.
+transformers
+accelerate
+peft
+bitsandbytes
+numpy
+scikit-learn
